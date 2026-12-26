@@ -2,7 +2,7 @@
   <img src="assets/intro.svg?v=1" alt="Aman Kumar — MCA graduate, open to software engineering opportunities" width="100%" />
 </div>
 
-# Hi, I'm Aman Kumar 👋
+# Hi,
 
 I'm an MCA graduate from the University of Hyderabad. I enjoy solving problems in C++, building backend applications, and exploring new technologies. I'm open to software engineering opportunities.
 
