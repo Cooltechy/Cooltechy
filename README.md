@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="assets/intro.svg?v=3" alt="Aman Kumar, MCA graduate from the University of Hyderabad, open to software engineering opportunities" width="100%" />
+  <img src="assets/intro.svg?v=4" alt="Aman Kumar, Software Engineer and MCA graduate from the University of Hyderabad, open to software engineering opportunities" width="100%" />
+  <br/>
+  <img src="assets/about.svg" alt="About me: backend applications and problem-solving in C++; 1,000+ LeetCode problems, 300+ day streak in 2026, two projects showcased at ARCHETYPE 2025, computer vision internship at Nighwan" width="100%" />
   <br/>
   <a href="https://github.com/Cooltechy/bookvenue"><img src="assets/venue-booking.svg?v=3" alt="Projects: Venue Booking System, MCA major MERN project for venue approvals, role-based access and conflict detection. View repository." width="100%" /></a>
   <br/>
@@ -7,11 +9,11 @@
   <br/>
   <img src="assets/computer-vision.svg?v=3" alt="YOLO object detection, computer vision internship including object and number plate detection and model fine-tuning" width="100%" />
   <br/>
-  <img src="assets/right-now.svg?v=3" alt="My focus: DSA and competitive programming in C++, backend development, AI and software engineering opportunities" width="100%" />
+  <a href="https://leetcode.com/u/techybuddy/"><img src="assets/leetcode-dashboard.svg" alt="My focus: LeetCode dashboard: total solved, difficulty breakdown, contest rating and rating history" width="100%" /></a>
+  <br/>
+  <img src="assets/right-now.svg?v=5" alt="Exploring: backend development, AI and software engineering opportunities" width="100%" />
   <br/>
   <img src="assets/toolkit.svg?v=3" alt="Tech stack: C, C++, Java, Python, Node.js, Express.js, React, HTML, CSS, SQL, MongoDB, prompt engineering, RAG, YOLO, Git, GitHub, VS Code" width="100%" />
-  <br/>
-  <a href="https://leetcode.com/u/techybuddy/"><img src="assets/card.svg?v=3" alt="Competitive programming: 1,000+ LeetCode problems solved, regular contest practice and problem-solving intuition" width="100%" /></a>
   <br/>
   <img src="assets/say-hi.svg?v=3" alt="Connect with Aman Kumar, open to software engineering opportunities" width="100%" />
   <br/>

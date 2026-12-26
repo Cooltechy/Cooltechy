@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="351" viewBox="0 0 1000 351" role="img"><title>About me and highlights</title><defs><linearGradient id="g"><stop stop-color="#247bff"/><stop offset=".55" stop-color="#7868ff"/><stop offset="1" stop-color="#ff354f"/></linearGradient><pattern id="d" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#314363"/></pattern></defs><style>text{font-family:Arial,DejaVu Sans,sans-serif;fill:#f3f6ff}.m{fill:#aab6d0}.accent{fill:#83b5ff;letter-spacing:1.4px;font-weight:bold}</style><rect width="1000" height="351" rx="24" fill="#070b16"/><rect width="1000" height="351" rx="24" fill="url(#d)" opacity=".55"/><text x="55" y="52" font-size="36" font-weight="700">About me</text><rect x="38" y="75" width="924" height="251" rx="18" fill="#0d172b" stroke="url(#g)"/><rect x="38" y="75" width="7" height="251" rx="3" fill="url(#g)"/>
+<text x="65" y="111" font-size="20">I enjoy solving algorithmic problems in C++ and building backend applications.</text>
+<text x="65" y="142" font-size="20" class="m">My experience ranges from MERN projects to computer vision, and I’m always</text>
+<text x="65" y="171" font-size="20" class="m">exploring new technologies and improving my problem-solving skills.</text>
+<line x1="65" y1="193" x2="935" y2="193" stroke="#263858"/>
+<text x="65" y="220" font-size="16" class="accent">HIGHLIGHTS</text>
+<circle cx="73" cy="245" r="5" fill="#247bff"/><text x="88" y="251" font-size="19">1,000+ LeetCode problems solved • 300+ day streak in 2026</text>
+<circle cx="73" cy="275" r="5" fill="#8b78ff"/><text x="88" y="281" font-size="19">Showcased two projects at ARCHETYPE 2025, University of Hyderabad</text>
+<circle cx="73" cy="305" r="5" fill="#ff354f"/><text x="88" y="311" font-size="19">Computer Vision Intern at Nighwan • YOLO model fine-tuning</text>
+</svg>
