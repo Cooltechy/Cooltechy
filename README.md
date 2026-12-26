@@ -15,7 +15,7 @@
   <br/>
   <img src="assets/toolkit.svg?v=3" alt="Tech stack: C, C++, Java, Python, Node.js, Express.js, React, HTML, CSS, SQL, MongoDB, prompt engineering, RAG, YOLO, Git, GitHub, VS Code" width="100%" />
   <br/>
-  <img src="assets/say-hi.svg?v=3" alt="Connect with Aman Kumar, open to software engineering opportunities" width="100%" />
+  <img src="assets/say-hi.svg?v=4" alt="Connect with Aman Kumar, open to software engineering opportunities" width="100%" />
   <br/>
   <a href="https://github.com/Cooltechy"><img src="assets/github-link.svg?v=3" alt="GitHub" width="31%" /></a>
   <a href="https://leetcode.com/u/techybuddy/"><img src="assets/leetcode-link.svg?v=3" alt="LeetCode" width="31%" /></a>
